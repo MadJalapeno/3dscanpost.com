@@ -30,7 +30,7 @@ Drag to rotate, scroll or pinch to zoom, and switch to wireframe to see the mesh
 
 ## What it is
 
-My favorite wrench pliers, scanned as a mesh. I actually have the 5", 10" and 16" sizes, all bought from <a href="https://kctool.com/products/knipex-7-pliers-wrench-chrome-plastic-grip" target="_blank" rel="noopener">KC Tool<span class="sr-only"> (external site, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a>.
+My favorite wrench pliers, scanned as a mesh. I actually have the 5", 10" and 16" sizes, all bought from <a href="https://kctool.com/products/knipex-7-pliers-wrench-chrome-plastic-grip?rfsn=9428185.46bd8e" target="_blank" rel="noopener">KC Tool<span class="sr-only"> (external site, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a>. The really nice thing about them is that the jaws are parallel and can apply a lot of force. I use them a lot of the time as a mini press-tool for inserting threaded inserts.
 
 ## Why I scanned it
 
