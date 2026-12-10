@@ -38,6 +38,6 @@ I wanted to make a Gridfinity tray to hold my smallest pliers, so I scanned them
 
 ## What the scan shows
 
-The long handles, the sliding jaw and the serrated gripping faces all come through, which makes it a good test of how a scan handles a part with moving pieces and fine teeth. You can even see the Knipex logo on the side.
+The grip on the  handles, and sliding jaw mechanism all come through, which makes it a good test of how a scan handles a part with moving pieces and fine teeth. You can even see the Knipex logo on the side.
 
 Want something like this for your own part? [Request a quote](/quote/), or see how [3D scanning for 3D printing](/3d-scanning-for-3d-printing/) and [reverse engineering](/reverse-engineering-3d-scanning/) work.

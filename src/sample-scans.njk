@@ -1,0 +1,97 @@
+---
+layout: article.njk
+title: "Sample 3D Scan Files | Download Raw and Processed STL | 3DScanPost"
+breadcrumb: "Sample Scans"
+description: "Download real sample 3D scans as raw and processed STL files, with scan mode, point spacing, triangle count, accuracy and the cleanup applied. Judge the quality before you order."
+permalink: /sample-scans/
+# TODO(publish): this page is hidden from search engines and the sitemap until the sample files exist.
+# When sampleScans.js is filled in, delete the `noindex: true` line and add `tags: indexable`.
+noindex: true
+threeImportMap: true
+---
+
+<h1>Sample 3D Scans</h1>
+
+<p>Photos of a scan only tell you so much. These are real files from our scanner that you can download, open in your own CAD, slicer or mesh software, and measure. Each part comes in two forms, so you can see both what comes off the scanner and what you would get back from us.</p>
+
+<h2>Raw and processed</h2>
+
+<ul>
+  <li><strong>Raw</strong> is the mesh exactly as it left the scanner: no cleanup, no hole filling, no reduction. It shows what the scanner really captured, including its flaws.</li>
+  <li><strong>Processed</strong> is the same scan after cleanup. Each spec box lists exactly what was done.</li>
+</ul>
+
+<p>To check a file, open it and measure something you know, such as a hole diameter or the distance between two faces. Better still, load it into the free <a href="/tools/3d-mesh-tools/">3D Mesh Tools</a> to run the mesh health check, or compare it with a CAD model using <a href="/tools/3d-mesh-compare/">3D Mesh Compare</a>.</p>
+
+{%- for scan in sampleScans %}
+<section class="not-prose my-12" aria-labelledby="{{ scan.id }}-title">
+  <h2 id="{{ scan.id }}-title" class="font-display text-2xl font-bold tracking-tight">{% if scan.name %}{{ scan.name }}{% else %}<span class="text-warning">TODO(spec): part name</span>{% endif %}</h2>
+  <p class="mt-2 opacity-80">{% if scan.summary %}{{ scan.summary }}{% else %}<span class="text-warning">TODO(spec): what the part is and why it makes a good test.</span>{% endif %}</p>
+  <p class="mt-1 font-mono text-sm opacity-70">{% if scan.material %}{{ scan.material }}{% else %}<span class="text-warning">TODO(spec): material and size.</span>{% endif %}</p>
+
+  {%- if scan.viewer %}
+  {%- set viewerSrc = scan.viewer.src %}{% set viewerScale = scan.viewer.scale %}{% set viewerLabel = scan.viewer.label %}
+  {%- include "mesh-viewer.njk" %}
+  {%- endif %}
+
+  <div class="mt-6 grid gap-6 lg:grid-cols-2">
+    {%- for f in scan.files %}
+    <div class="card card-border bg-base-100">
+      <div class="card-body">
+        <h3 class="card-title font-display text-xl">{{ f.kind }}</h3>
+        <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">Scan mode</dt>
+          <dd>{% if f.scanMode %}{{ f.scanMode }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">Point spacing</dt>
+          <dd>{% if f.pointSpacing %}{{ f.pointSpacing }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">Triangles</dt>
+          <dd>{% if f.triangles %}{{ f.triangles }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">File size</dt>
+          <dd>{% if f.fileSize %}{{ f.fileSize }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">Accuracy</dt>
+          <dd>{% if f.accuracy %}{{ f.accuracy }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+          <dt class="font-mono text-xs font-semibold uppercase tracking-wider opacity-70">Cleanup done</dt>
+          <dd>{% if f.cleanup %}{{ f.cleanup }}{% else %}<span class="text-warning">TODO(spec)</span>{% endif %}</dd>
+        </dl>
+        <div class="card-actions mt-2">
+          {%- if f.href %}
+          <a href="{{ f.href }}" download class="btn btn-primary">Download STL{% if f.fileSize %} ({{ f.fileSize }}){% endif %}</a>
+          {%- else %}
+          <span class="btn btn-disabled">TODO(scan): STL file</span>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+
+  <h3 class="mt-8 font-display text-xl font-semibold">Close-ups</h3>
+  <div class="mt-4 grid gap-6 sm:grid-cols-2">
+    {%- if scan.shots and scan.shots.length %}
+    {%- for s in scan.shots %}
+    {% shot s.file, s.alt, s.caption %}
+    {%- endfor %}
+    {%- else %}
+    <div class="grid min-h-48 place-items-center rounded-box border-2 border-dashed border-warning/60 p-6 text-center text-sm text-warning">TODO(scan): close-up screenshot of the raw mesh at full zoom</div>
+    <div class="grid min-h-48 place-items-center rounded-box border-2 border-dashed border-warning/60 p-6 text-center text-sm text-warning">TODO(scan): close-up screenshot of the processed mesh, same view</div>
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}
+
+<h2>Accuracy is not resolution</h2>
+
+<p>The spec boxes list both, and they measure different things.</p>
+
+<ul>
+  <li><strong>Resolution</strong> is how closely the scanner samples the surface: the point spacing, which shows up as the triangle count. It decides the smallest feature you can see.</li>
+  <li><strong>Accuracy</strong> is how far a point on the mesh sits from the true surface. Our laser mode is rated at <strong>±0.2mm</strong>.</li>
+</ul>
+
+<p>A mesh with a million triangles is not necessarily more accurate than one with a hundred thousand, and a dense mesh can look sharp while sitting a tenth of a millimeter off. Going the other way, a reduced mesh can stay accurate to a few thousandths of a millimeter while losing the detail you'd need for a small engraving. When you compare the raw and processed files, notice what changed: usually the triangle count and file size, much more than the accuracy.</p>
+
+<p>For the cleanup itself, see <a href="/tools/3d-mesh-tools/">3D Mesh Tools</a>, which tells you how far the surface moved each time you reduce a mesh.</p>
+
+<h2>Want your own part scanned?</h2>
+
+<p>Send photos and we'll recommend a scan type. See <a href="/3d-scanning-for-3d-printing/">3D scanning for 3D printing</a> and <a href="/reverse-engineering-3d-scanning/">reverse engineering</a> for what you can do with the file, or look at the <a href="/examples/">examples</a> for scans you can rotate in the browser.</p>

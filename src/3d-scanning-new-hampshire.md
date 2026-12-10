@@ -14,7 +14,7 @@ tags: indexable
 ## Three ways to get scanned
 
 - **Mail it to us.** Photograph your part, get a quote, and ship it to us, including a return shipping label in the package. This works from anywhere in the world, and it is how most customers use the service. See [how it works](/#how-it-works).
-- **Bring it to us.** If you're local, we can arrange for you to come to our Seacoast, NH facility.
+- **Bring it to us.** If you're local, we can arrange for you to come to our Seacoast, NH facility. This is best for people in New Hampshire, Maine or Massachusetts who want something quickly.
 - **We come to you.** For parts that can't be moved, we can travel to you, up to about one hour of travel time. Our mileage rate is the standard IRS rate.
 
 ## What you get
@@ -30,7 +30,7 @@ Standard scans start at **$55** and scale with part complexity and scan time. Yo
 
 ## Local questions
 
-**What size parts can you scan?** From roughly 50mm cubes up to about half the size of a car. If you're not sure, send photos and we'll tell you.
+**What size parts can you scan?** From roughly 50mm cubes up to about half the size of a car. If you're not sure, send photos and we'll tell you. It helps a lot if you say what you want the scan for.
 
 **Can you scan shiny or dark parts?** Yes. For reflective, transparent or very dark surfaces we can apply a temporary scanning spray that evaporates after scanning.
 

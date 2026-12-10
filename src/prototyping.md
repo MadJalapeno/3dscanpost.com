@@ -28,7 +28,7 @@ Once you have a scan of an existing part, a manufacturing partner can turn it in
 
 <a href="https://jawstec.com" target="_blank" rel="sponsored noopener">JawsTec<span class="sr-only"> (external site, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a> is a US-based option when you want faster shipping and easier communication. We've worked with them a lot, and they always manage to impress us.
 
-<a href="https://sendcutsend.com" target="_blank" rel="noopener">SendCutSend<span class="sr-only"> (external site, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a> is a US-based option for laser-cut and bent sheet metal parts, such as plates and brackets. We've used them a lot.
+<a href="https://sendcutsend.com" target="_blank" rel="noopener">SendCutSend<span class="sr-only"> (external site, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a> is a US-based option for laser-cut and bent sheet metal parts, such as plates and brackets. We've used them a lot too.
 
 ## International
 

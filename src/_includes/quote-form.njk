@@ -19,7 +19,7 @@
                                 </div>
                                 <div class="fieldset">
                                     <label class="label" for="q-material">Material <span class="font-normal opacity-60">(optional)</span></label>
-                                    <input type="text" name="material" id="q-material" class="input w-full" placeholder="e.g. black ABS, aluminium" />
+                                    <input type="text" name="material" id="q-material" class="input w-full" placeholder="e.g. black ABS, aluminum" />
                                 </div>
                                 <div class="fieldset">
                                     <label class="label" for="q-country">Country <span class="font-normal opacity-60">(optional)</span></label>
@@ -31,6 +31,11 @@
                                         <option>Standard (2-3 days)</option>
                                         <option>Express (24 hours)</option>
                                     </select>
+                                </div>
+                                <div class="fieldset sm:col-span-2">
+                                    <label class="label" for="q-purpose">What will you use the scan for? <span class="font-normal opacity-60">(optional)</span></label>
+                                    <input type="text" name="purpose" id="q-purpose" class="input w-full" maxlength="200" placeholder="e.g. 3D print a replacement, CAD model for machining, check a part against its drawing" />
+                                    <p class="label text-xs">Knowing the end use helps us pick the right scan type and tell you whether you need a mesh (STL) or a CAD model (STEP).</p>
                                 </div>
                                 <div class="fieldset sm:col-span-2">
                                     <label class="label" for="q-message">About your part</label>

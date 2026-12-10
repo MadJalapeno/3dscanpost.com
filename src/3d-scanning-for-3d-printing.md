@@ -9,7 +9,7 @@ tags: indexable
 
 # 3D Scanning for 3D Printing
 
-Need to reproduce a broken part, make an adapter that fits an existing object, or print a copy of something that has no CAD model? A 3D scan gives you a digital mesh of the real thing, which you can load into a slicer or modelling tool.
+Need to reproduce a broken part, make an adapter that fits an existing object, or print a copy of something that has no CAD model? A 3D scan gives you a digital mesh of the real thing, which you can load into a slicer or modeling tool.
 
 ## From physical part to STL
 
@@ -25,7 +25,7 @@ Need to reproduce a broken part, make an adapter that fits an existing object, o
 - <a href="https://en.wikipedia.org/wiki/PLY_(file_format)" target="_blank" rel="noopener"><strong>PLY</strong><span class="sr-only"> (Wikipedia, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a> can carry color information as well as triangulated geometry, which matters if you're printing in color or want a realistic visual of the object.
 - <a href="https://en.wikipedia.org/wiki/ISO_10303-21" target="_blank" rel="noopener"><strong>STEP</strong><span class="sr-only"> (Wikipedia, opens in a new tab)</span><span aria-hidden="true" title="External link, opens in a new tab"> ↗</span></a> mathematically models surfaces and is the most accurate format.
 
-We can deliver either. Once you have the file, our [prototyping page](/prototyping/) lists places to get it printed or machined.
+We can deliver either STL or PLY for just scans, but STEP files need to be made in a CAD program. Once you have the file, our [prototyping page](/prototyping/) lists places to get it printed or machined.
 
 ## Are scans accurate?
 
@@ -37,6 +37,6 @@ Scan files are high-quality meshes, but depending on your use they may need clea
 
 ## Tricky surfaces
 
-Shiny, transparent or very dark parts can be hard to scan. We can apply a temporary scanning spray that evaporates after scanning.
+Shiny, transparent or very dark parts can be hard to scan. We can apply a temporary scanning spray that fully evaporates after scanning.
 
-Pricing starts at **$55** with 2-3 day turnaround, or 24-hour express for a 30% premium. See [pricing](/#pricing), or read about [3D scanning in New Hampshire](/3d-scanning-new-hampshire/) if you'd rather drop off locally.
+Pricing starts at **$55** with 2-3 day turnaround, or 24-hour express for a 30% premium. See [pricing](/#pricing), or read about [3D scanning in New Hampshire](/3d-scanning-new-hampshire/) if you'd rather drop off locally (also includes Maine and Massachusetts).
