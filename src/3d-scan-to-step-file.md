@@ -69,8 +69,6 @@ Check the model against the physical part before you rely on it. Our [service di
 
 **Can you make it parametric?** We can structure the model with sensible dimensions and features. Without your design intent we can't know which dimension drives which.
 
-**Can I try it first?** Look at the [sample scans](/sample-scans/) to see what the scan quality is like before you commit.
-
 ## How to start
 
 [Request a quote](/quote/) with photos of the part from several angles, approximate dimensions and material, and mention that you want a STEP file. We'll recommend the right scan type and send a price.

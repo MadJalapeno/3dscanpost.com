@@ -1,5 +1,12 @@
 // Sample scans shown on /sample-scans/. Fill in the nulls as you scan each part.
 //
+// LINKS TO /sample-scans/ ARE CURRENTLY REMOVED from the site. When this page has real files, put them back in:
+//   - src/_includes/navigation.njk: a "Sample Scans" <li> after "Examples", in the mobile menu and the desktop menu
+//   - src/_includes/footer.njk: a "Sample Scans" link in the Explore list, after "Examples"
+//   - src/3d-scan-to-step-file.md: the "Can I try it first?" question in the Questions section
+//   - src/reverse-engineering-3d-scanning.md: the commented-out "Not sure the scan quality is enough" line
+// Also delete `noindex: true` and add `tags: indexable` in src/sample-scans.njk.
+//
 // Anything left as null renders as a visible "TODO(spec)" / "TODO(scan)" marker on the page, so it is
 // easy to see what is missing: search the built page for "TODO". Copy the whole object to add a part.
 //
