@@ -73,6 +73,7 @@ async function submit(request, env, ctx) {
     dimensions: cleanText(form.get("dimensions"), LIMITS.maxShort),
     material: cleanText(form.get("material"), LIMITS.maxShort),
     turnaround: cleanText(form.get("turnaround"), LIMITS.maxShort),
+    purpose: cleanText(form.get("purpose"), LIMITS.maxShort),
   };
 
   // Photos: count, per-file and total size, declared type, then the real type from the bytes.
@@ -127,6 +128,7 @@ async function submit(request, env, ctx) {
     `Dimensions: ${details.dimensions || "-"}`,
     `Material: ${details.material || "-"}`,
     `Turnaround: ${details.turnaround || "-"}`,
+    `Intended use: ${details.purpose || "-"}`,
     `Disclaimer: agreed`,
     `Detected location: ${geoText}`,
     "",
