@@ -3,7 +3,7 @@ layout: default.njk
 permalink: /tools/
 title: "Free 3D Scan Tools | Align & Compare Meshes | 3DScanPost"
 tags: indexable
-description: "Two free desktop tools for 3D scan data: align, repair and shrink STL scans, then compare a reverse-engineered model against the scan it came from."
+description: "Three free desktop tools for 3D scan data: align and repair STL scans, cut them into STEP sections, and compare a CAD model against the scan."
 ogImage: /assets/images/og/compare.jpg
 ogImageAlt: "A deviation color map of a scanned remote control in 3D Mesh Compare"
 breadcrumb: "Free Tools"
@@ -16,7 +16,7 @@ breadcrumb: "Free Tools"
     <div>
       <span class="badge badge-ghost font-mono uppercase tracking-wider">Free desktop software</span>
       <h1 class="mt-6 font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">Free 3D Scan Tools</h1>
-      <p class="mt-6 text-xl opacity-80">Two free programs for working with 3D scan data. Windows, macOS and Linux.</p>
+      <p class="mt-6 text-xl opacity-80">Three free programs for working with 3D scan data. Windows, macOS and Linux.</p>
       <div class="stats stats-vertical xl:stats-horizontal mt-8 max-w-full border border-base-content/10 bg-base-100">
         <div class="stat">
           <div class="stat-title font-mono uppercase tracking-wider">Platforms</div>
@@ -26,7 +26,7 @@ breadcrumb: "Free Tools"
         <div class="stat">
           <div class="stat-title font-mono uppercase tracking-wider">Needs</div>
           <div class="stat-value font-mono text-lg text-primary">Python 3.10+</div>
-          <div class="stat-desc font-mono">Five free libraries</div>
+          <div class="stat-desc font-mono">Five free libraries, two more for Sections</div>
         </div>
         <div class="stat">
           <div class="stat-title font-mono uppercase tracking-wider">Cost</div>
@@ -50,7 +50,7 @@ breadcrumb: "Free Tools"
 
   <!-- Choose a tool -->
   <div class="mx-auto max-w-6xl px-6 pb-20">
-    <div class="grid gap-6 md:grid-cols-2">
+    <div class="grid gap-6 md:grid-cols-3">
       <a href="#mesh-tools" class="card card-border bg-base-100 transition-colors hover:border-primary motion-reduce:transition-none">
         <div class="card-body">
           <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 1</span>
@@ -59,9 +59,17 @@ breadcrumb: "Free Tools"
           <span class="font-semibold text-primary">Align &amp; modify scans →</span>
         </div>
       </a>
-      <a href="#mesh-compare" class="card card-border bg-base-100 transition-colors hover:border-primary motion-reduce:transition-none">
+      <a href="#mesh-sections" class="card card-border bg-base-100 transition-colors hover:border-primary motion-reduce:transition-none">
         <div class="card-body">
           <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 2</span>
+          <h2 class="card-title font-display text-2xl">3D Mesh Sections</h2>
+          <p class="opacity-80">Cut a scan into flat sections, radial planes or rings and save them as STEP surfaces for CAD.</p>
+          <span class="font-semibold text-primary">Cut a scan into sections →</span>
+        </div>
+      </a>
+      <a href="#mesh-compare" class="card card-border bg-base-100 transition-colors hover:border-primary motion-reduce:transition-none">
+        <div class="card-body">
+          <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 3</span>
           <h2 class="card-title font-display text-2xl">3D Mesh Compare</h2>
           <p class="opacity-80">Compare a reverse-engineered model with the scan data it came from, and see every point's deviation.</p>
           <span class="font-semibold text-primary">Compare to scan data →</span>
@@ -124,12 +132,36 @@ breadcrumb: "Free Tools"
   </div>
 </section>
 
-<!-- ============ TOOL 2: 3D Mesh Compare ============ -->
-<section id="mesh-compare" class="py-20">
+<!-- ============ TOOL 2: 3D Mesh Sections ============ -->
+<section id="mesh-sections" class="py-20">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2">
+    <div>
+      <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 2</span>
+      <h2 class="mt-2 font-display text-3xl font-bold tracking-tight md:text-4xl after:mt-3 after:block after:h-0.5 after:w-12 after:bg-primary after:content-['']">3D Mesh Sections</h2>
+      <p class="mt-6 text-xl opacity-80">Instead of tracing over a mesh by hand, cut the scan into sections and get clean STEP surfaces, one per cut, to sketch on, convert edges from or loft between.</p>
+      <ul class="mt-6 mb-8 space-y-3">
+        <li class="flex gap-3"><svg class="mt-1 size-5 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span><strong>Three ways to cut</strong> — parallel sections, radial planes around an axis, or cylindrical rings</span></li>
+        <li class="flex gap-3"><svg class="mt-1 size-5 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span><strong>Clean edges</strong> — lines and smooth splines, split at sharp corners, with holes kept</span></li>
+        <li class="flex gap-3"><svg class="mt-1 size-5 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span><strong>Preview first</strong> — see every cut before anything is made</span></li>
+        <li class="flex gap-3"><svg class="mt-1 size-5 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span><strong>Works with Claude</strong> — also runs as an MCP server, and from the command line for batches</span></li>
+      </ul>
+      <div class="flex flex-wrap gap-4">
+        <a href="/tools/3d-mesh-sections/" class="btn btn-primary btn-lg">3D Mesh Sections guide</a>
+        <a href="https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip" class="btn btn-outline btn-lg">Download</a>
+      </div>
+    </div>
+    <div>
+      {% shot "slice-radial.webp", "Radial planes every 15 degrees through a scanned hub cap in 3D Mesh Sections", "Radial planes every 15 degrees through a scanned hub cap." %}
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOL 3: 3D Mesh Compare ============ -->
+<section id="mesh-compare" class="border-y border-base-content/10 bg-base-200 py-20">
   <div class="mx-auto max-w-6xl px-6">
     <div class="mb-16 grid items-center gap-12 lg:grid-cols-2">
       <div>
-        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 2</span>
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-primary">Tool 3</span>
         <h2 class="mt-2 font-display text-3xl font-bold tracking-tight md:text-4xl after:mt-3 after:block after:h-0.5 after:w-12 after:bg-primary after:content-['']">3D Mesh Compare</h2>
         <p class="mt-6 text-xl opacity-80">How close is your reverse-engineered model to the scan it came from? Export the model as an STL, line it up with the scan data, and every point is colored by its distance from the reference surface.</p>
         <ul class="mt-6 space-y-3 mb-8">
@@ -196,7 +228,7 @@ breadcrumb: "Free Tools"
   <div class="mx-auto max-w-6xl px-6">
     <div class="max-w-3xl">
       <h2 class="font-display text-3xl font-bold tracking-tight md:text-4xl after:mt-3 after:block after:h-0.5 after:w-12 after:bg-primary after:content-['']">Free, and installed together</h2>
-      <p class="mt-6 opacity-80">Both programs are in one download — a small Python program that needs Python 3.10 or newer. No license fees, no subscriptions. Source on <a class="link link-primary" href="https://github.com/madjalapeno/3dmeshtools">GitHub</a>.</p>
+      <p class="mt-6 opacity-80">All three programs are in one download — small Python programs that need Python 3.10 or newer. No license fees, no subscriptions. Source on <a class="link link-primary" href="https://github.com/madjalapeno/3dmeshtools">GitHub</a>.</p>
       <div class="mt-8 flex flex-wrap gap-4">
         <a href="https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip" class="btn btn-primary btn-lg">Download (zip)</a>
         <a href="/tools/install/" class="btn btn-outline btn-lg">Installation guide</a>

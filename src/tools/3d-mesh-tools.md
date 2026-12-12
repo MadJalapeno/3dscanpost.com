@@ -26,7 +26,7 @@ Scanning a part so you can rebuild it in CAD? See how to [bring an STL scan into
 
 {% shot "03-leveled-centred.png", "A scan leveled and centered in 3D Mesh Tools", "A 5 million triangle scan, leveled and centered on the origin." %}
 
-*Current version: 2.2.0 · Windows, macOS and Linux · requires Python 3.10 or newer*
+*Current version: 2.5.3 · Windows, macOS and Linux · requires Python 3.10 or newer*
 
 ## What it does
 
@@ -71,7 +71,7 @@ It opens **STL, PLY and OBJ** files and saves binary STL.
 
 ## Installing
 
-Install it first — [installation guide](/tools/install/). Both programs come in the same download.
+Install it first — [installation guide](/tools/install/). All three programs come in the same download.
 
 ## Running it
 
@@ -184,4 +184,4 @@ Hole filling suits small holes. Big gaps in a scan are better rescanned than fil
 
 ## Download
 
-[Download the zip](https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip) — contains both programs. See the [installation guide](/tools/install/), or browse the [source on GitHub](https://github.com/madjalapeno/3dmeshtools).
+[Download the zip](https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip) — contains all three programs. See the [installation guide](/tools/install/), or browse the [source on GitHub](https://github.com/madjalapeno/3dmeshtools).

@@ -35,7 +35,7 @@ Whichever route you take, check the result against the scan afterwards. The last
 
 ## The method in this guide: section faces
 
-SolidWorks can open an STL, but you can't do much with it. This tutorial shows a better route for a part you want to rebuild. You ask Claude to slice the scan into cross-sections and hand them to you as a **STEP file**. SolidWorks opens that as a series of flat surfaces, one per cross-section, each with the section outline as its outer edge, and you build the part on top of them.
+SolidWorks can open an STL, but you can't do much with it. This tutorial shows a better route for a part you want to rebuild. (If you'd rather not use Claude, [3D Mesh Sections](/guides/scan-to-solidworks-3d-mesh-sections/) does the slicing for you in a window, and ends in the same place.) You ask Claude to slice the scan into cross-sections and hand them to you as a **STEP file**. SolidWorks opens that as a series of flat surfaces, one per cross-section, each with the section outline as its outer edge, and you build the part on top of them.
 
 The worked example is a scanned car hub cap. The method suits any part you want to rebuild from a scan, especially a part with a lot of curved surface.
 
@@ -217,6 +217,7 @@ In our example the dish and arm centers matched well, while the step ring and th
 ## Related
 
 - [3D Mesh Tools](/tools/3d-mesh-tools/) tidies, levels and reduces STL scans before you start.
+- [3D Mesh Sections](/tools/3d-mesh-sections/) cuts a scan into STEP surfaces without Claude, using flat sections, radial planes or rings.
 - [3D Mesh Compare](/tools/3d-mesh-compare/) compares two meshes and reports the deviation. For a step-by-step version, see [how to compare a 3D scan to a CAD model](/guides/compare-3d-scan-to-cad-model/).
 - [Reverse engineering with 3D scanning](/reverse-engineering-3d-scanning/) is our service for the whole job, delivered as a STEP file.
 - [Installation guide](/tools/install/)

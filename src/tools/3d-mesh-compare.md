@@ -20,7 +20,7 @@ ogImageAlt: "A deviation color map of a scanned remote control in 3D Mesh Compar
 
 [Download (zip)](https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip) · [Install guide](/tools/install/) · [3D Mesh Tools →](/tools/3d-mesh-tools/)
 
-*Current version: 2.2.0 · Windows, macOS and Linux · requires Python 3.10 or newer*
+*Current version: 2.5.3 · Windows, macOS and Linux · requires Python 3.10 or newer*
 
 {% shot "09-compare-deviation.png", "3D Mesh Compare deviation map with statistics and histogram", "Deviation map, statistics and histogram." %}
 
@@ -59,7 +59,7 @@ ogImageAlt: "A deviation color map of a scanned remote control in 3D Mesh Compar
 
 ## Installing
 
-Install it first — [installation guide](/tools/install/). Both programs come in the same download.
+Install it first — [installation guide](/tools/install/). All three programs come in the same download.
 
 ## Running it
 
@@ -97,4 +97,4 @@ Once a scan is aligned, you can turn it into flat section faces for SolidWorks. 
 
 ## Download
 
-[Download the zip](https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip) — contains both programs. See the [installation guide](/tools/install/), or browse the [source on GitHub](https://github.com/madjalapeno/3dmeshtools).
+[Download the zip](https://github.com/madjalapeno/3dmeshtools/archive/refs/heads/main.zip) — contains all three programs. See the [installation guide](/tools/install/), or browse the [source on GitHub](https://github.com/madjalapeno/3dmeshtools).

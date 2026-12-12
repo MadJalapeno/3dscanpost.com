@@ -14,7 +14,7 @@ parent:
 
 # Installing 3D Mesh Tools and 3D Mesh Compare
 
-[3D Mesh Tools](/tools/3d-mesh-tools/) and [3D Mesh Compare](/tools/3d-mesh-compare/) are installed together — one download, one set of libraries. They are small Python programs, so you'll need Python and five free libraries. The source code is on [GitHub](https://github.com/madjalapeno/3dmeshtools).
+[3D Mesh Tools](/tools/3d-mesh-tools/) and [3D Mesh Compare](/tools/3d-mesh-compare/) are installed together — one download, one set of libraries. They are small Python programs, so you'll need Python and five free libraries. The source code is on [GitHub](https://github.com/madjalapeno/3dmeshtools). The download also contains [3D Mesh Sections](/tools/3d-mesh-sections/), which needs Python 3.11 or newer and two extra packages, and offers to install them the first time you run it.
 
 3D Mesh Tools and 3D Mesh Compare are small Python programs that share the same libraries. You'll need Python and five free libraries.
 
